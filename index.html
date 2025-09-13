@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Websites Bookmark" />
+    <title>bookmark</title>
+    <link rel="icon" href="./images/bookmark.png" data--h-bstatus="0OBSERVED" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Righteous&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=PT+Sans+Caption:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css-folder/all.min.css" />
+    <link rel="stylesheet" href="css-folder/bootstrap.min.css" />
+    <link rel="stylesheet" href="css-folder/bookmark.css" />
+  </head>
+  <body class="container">
+    <h1 class="m-auto mt-5 text-center">Bookmarker</h1>
+    <section class="mt-5 border-black">
+      <div>
+        <h2 class="pt-5 mb-5 text-center">
+          <i class="fa-solid fa-bookmark"></i> Bookmark your favorite sites
+          <i class="fa-solid fa-bookmark"></i>
+        </h2>
+        <label class="p-one mb-2" for="siteName"
+          ><i class="fa-solid fa-book-bookmark"></i> Site Name</label
+        >
+        <input
+          id="siteName"
+          class="form-control mb-5"
+          placeholder="Bookmark Name"
+          type="text"
+        />
+        <div class="alert alert-danger mt-2 py-2 d-none">
+          Name must start uppercase
+        </div>
+      </div>
+      <div>
+        <label class="p-one mb-2" for="siteName"
+          ><i class="fa-solid fa-link"></i> Site URL</label
+        >
+        <input
+          id="siteUrl"
+          class="form-control"
+          placeholder="Website URL"
+          type="text"
+        />
+        <div class="alert alert-danger mt-2 py-2 d-none">
+          Site must start www. eg. (www.google.com)
+        </div>
+      </div>
+      <button
+        id="submit"
+        class="text-white start-50 btn btn-danger position-relative translate-middle-x my-4 px-5"
+      >
+        Submit
+      </button>
+    </section>
+    <div class="w-100 mx-auto mt-4 text-center">
+      <table class="table">
+        <thead>
+          <th>index</th>
+          <th>Website Name</th>
+          <th>Visit</th>
+          <th>Delete</th>
+        </thead>
+        <tbody id="tableData"></tbody>
+      </table>
+    </div>
+
+    <script src="js-folder/all.min.js"></script>
+    <script src="js-folder/bootstrap.bundle.min.js"></script>
+    <script src="js-folder/bookmark.js"></script>
+  </body>
+</html>
